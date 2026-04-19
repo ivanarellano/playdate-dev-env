@@ -42,8 +42,7 @@ if (-not (Get-Command code -ErrorAction SilentlyContinue)) {
 } else {
     # Install recommended VS Code extensions
     $extensions = @(
-        "sumneko.lua",           # Lua LSP — autocomplete, diagnostics
-        "eamodio.gitlens",       # Git history and blame
+        "sumneko.lua",           # Lua LSP - autocomplete, diagnostics
         "ms-vscode.powershell"   # PowerShell scripting support
     )
 
@@ -61,7 +60,7 @@ if (Get-Command git -ErrorAction SilentlyContinue) {
     $gitVersion = git --version
     Write-Host "[OK] $gitVersion" -ForegroundColor Green
 } else {
-    Write-Host "[WARN] Git not found in PATH — install from https://git-scm.com" -ForegroundColor Yellow
+    Write-Host "[WARN] Git not found in PATH - install from https://git-scm.com" -ForegroundColor Yellow
 }
 
 # 6. Summary
@@ -76,4 +75,5 @@ Write-Host "  3. Copy build.ps1 and .gitignore from this repo into your game rep
 Write-Host "  4. Build your game:"
 Write-Host "     .\build.ps1"
 Write-Host ""
-Write-Host "Simulator location: $SDKPath\bin\PlaydateSimulator.exe"
+Write-Host "Simulator location: $SDKPath\bin\PlaydateSimulator.exe" -NoNewline
+Write-Host ""

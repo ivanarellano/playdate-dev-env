@@ -1,4 +1,4 @@
-# build.ps1 — Place this in the ROOT of your game repo
+# build.ps1 - Place this in the ROOT of your game repo
 # Usage: .\build.ps1 [GameName] [-Run]
 # Examples:
 #   .\build.ps1                    # builds MyGame.pdx
