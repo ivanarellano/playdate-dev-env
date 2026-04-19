@@ -1,0 +1,17 @@
+# === Playdate Game Repo .gitignore ===
+# Rename this file to .gitignore in your game repo
+
+# Compiled output — never commit .pdx bundles
+*.pdx/
+*.pdx
+
+# VS Code local/personal settings (shared settings go in .vscode/settings.json)
+.vscode/launch.json
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Lua compiled bytecode (not used by Playdate, but just in case)
+*.luac
